@@ -8,12 +8,8 @@ A responsive **React Timer App** with lap functionality, designed to work on all
 - Lap list in a fixed-height scrollable card
 - Full-screen background image
 
-## Screenshots
-
-![Timer Screenshot](./src/assets/clock.png)
-
 ## How to Run Locally
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/react-timer-app.git
+git clone https://github.com/hamza5849/my-timer.git
